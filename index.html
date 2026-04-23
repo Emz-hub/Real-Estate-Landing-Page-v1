@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meridian Estates — Find Your Place in the World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-mark">M</span>
+        <span class="logo-text">Meridian Estates</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#properties">Properties</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#contact" class="nav-cta">Get Started</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-bg-img" id="heroBg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-grain"></div>
+    </div>
+
+    <div class="hero-floats">
+      <div class="float-shape f1"></div>
+      <div class="float-shape f2"></div>
+      <div class="float-shape f3"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal-fade">
+        <span class="badge-dot"></span>
+        Trusted by 500+ Families in the Bay Area
+      </div>
+      <h1 class="hero-headline reveal-up">
+        Find the Home<br />
+        <em>You Deserve.</em>
+      </h1>
+      <p class="hero-sub reveal-up" style="--delay:0.15s">
+        Premium real estate guidance — buying, selling, and investing — <br class="br-desktop"/>
+        with an agent who treats your goals like their own.
+      </p>
+      <div class="hero-ctas reveal-up" style="--delay:0.3s">
+        <a href="#contact" class="btn-primary">
+          Book a Free Consultation
+          <svg viewBox="0 0 20 20" fill="none"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+        <a href="#properties" class="btn-ghost">View Properties</a>
+      </div>
+      <div class="hero-stats reveal-up" style="--delay:0.45s">
+        <div class="stat"><span class="stat-num">$2.4B</span><span class="stat-label">In Closed Sales</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">12 Yr</span><span class="stat-label">Local Experience</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Client Satisfaction</span></div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- PROPERTIES -->
+  <section class="section properties-section" id="properties">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Featured Listings</span>
+        <h2 class="section-title">Homes Worth<br /><em>Coming Home To</em></h2>
+        <p class="section-sub">Hand-picked properties across the most coveted neighborhoods — each one telling its own story.</p>
+      </div>
+
+      <div class="properties-grid">
+
+        <article class="prop-card reveal-up" style="--delay:0s">
+          <div class="prop-img-wrap">
+            <div class="prop-img" style="background:linear-gradient(135deg,#1a2a3a 0%,#2d4a6a 50%,#1e3a5a 100%)">
+              <div class="prop-img-inner"></div>
+              <div class="prop-badge">New Listing</div>
+            </div>
+          </div>
+          <div class="prop-body">
+            <div class="prop-meta">
+              <span class="prop-type">Single Family</span>
+              <span class="prop-price">$1,295,000</span>
+            </div>
+            <h3 class="prop-title">The Harlow Residence</h3>
+            <p class="prop-loc">
+              <svg viewBox="0 0 16 16" fill="none"><path d="M8 1.5C5.51 1.5 3.5 3.51 3.5 6c0 3.75 4.5 8.5 4.5 8.5s4.5-4.75 4.5-8.5c0-2.49-2.01-4.5-4.5-4.5Z" stroke="currentColor" stroke-width="1.2"/></svg>
+              Palo Alto, CA
+            </p>
+            <div class="prop-specs">
+              <span>4 Bed</span><span>3 Bath</span><span>2,840 sqft</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="prop-card prop-card--featured reveal-up" style="--delay:0.1s">
+          <div class="prop-img-wrap">
+            <div class="prop-img" style="background:linear-gradient(135deg,#0f1f2e 0%,#1a3a5a 40%,#2c5282 100%)">
+              <div class="prop-img-inner prop-img-inner--alt"></div>
+              <div class="prop-badge prop-badge--gold">Exclusive</div>
+            </div>
+          </div>
+          <div class="prop-body">
+            <div class="prop-meta">
+              <span class="prop-type">Modern Villa</span>
+              <span class="prop-price">$3,750,000</span>
+            </div>
+            <h3 class="prop-title">Horizon Point Estate</h3>
+            <p class="prop-loc">
+              <svg viewBox="0 0 16 16" fill="none"><path d="M8 1.5C5.51 1.5 3.5 3.51 3.5 6c0 3.75 4.5 8.5 4.5 8.5s4.5-4.75 4.5-8.5c0-2.49-2.01-4.5-4.5-4.5Z" stroke="currentColor" stroke-width="1.2"/></svg>
+              Atherton, CA
+            </p>
+            <div class="prop-specs">
+              <span>6 Bed</span><span>5 Bath</span><span>5,200 sqft</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="prop-card reveal-up" style="--delay:0.2s">
+          <div class="prop-img-wrap">
+            <div class="prop-img" style="background:linear-gradient(135deg,#1c2b3a 0%,#243447 50%,#1a2d40 100%)">
+              <div class="prop-img-inner prop-img-inner--c"></div>
+              <div class="prop-badge prop-badge--sold">Just Sold</div>
+            </div>
+          </div>
+          <div class="prop-body">
+            <div class="prop-meta">
+              <span class="prop-type">Townhouse</span>
+              <span class="prop-price">$875,000</span>
+            </div>
+            <h3 class="prop-title">Elmwood Corner</h3>
+            <p class="prop-loc">
+              <svg viewBox="0 0 16 16" fill="none"><path d="M8 1.5C5.51 1.5 3.5 3.51 3.5 6c0 3.75 4.5 8.5 4.5 8.5s4.5-4.75 4.5-8.5c0-2.49-2.01-4.5-4.5-4.5Z" stroke="currentColor" stroke-width="1.2"/></svg>
+              Menlo Park, CA
+            </p>
+            <div class="prop-specs">
+              <span>3 Bed</span><span>2 Bath</span><span>1,980 sqft</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="properties-cta reveal-up">
+        <a href="#contact" class="btn-outline">View All 47 Listings</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section why-section" id="about">
+    <div class="why-bg-shape"></div>
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Why Meridian</span>
+        <h2 class="section-title">An Agent Who<br /><em>Goes Further</em></h2>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card reveal-up" style="--delay:0s">
+          <div class="why-icon">
+            <svg viewBox="0 0 40 40" fill="none">
+              <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M20 10v10l6 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>12 Years of Local Mastery</h3>
+          <p>Deep roots in the Peninsula market mean you get insider access, market timing, and neighborhood intelligence no algorithm can replicate.</p>
+        </div>
+
+        <div class="why-card reveal-up" style="--delay:0.1s">
+          <div class="why-icon">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M8 30L20 10l12 20H8z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M15 30v-6h10v6" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3>Proven Negotiation Edge</h3>
+          <p>Our sellers net 4.2% above asking price on average. Our buyers consistently secure homes in competitive multiple-offer situations.</p>
+        </div>
+
+        <div class="why-card reveal-up" style="--delay:0.2s">
+          <div class="why-icon">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M20 6l3.09 9.26L32 15.27l-6.91 5.01L27.18 30 20 24.77 12.82 30l2.09-9.72L8 15.27l8.91-.01L20 6z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>White-Glove Service</h3>
+          <p>From staging consultation to closing day, every detail is handled with the care and discretion your biggest investment deserves.</p>
+        </div>
+
+        <div class="why-card reveal-up" style="--delay:0.3s">
+          <div class="why-icon">
+            <svg viewBox="0 0 40 40" fill="none">
+              <rect x="8" y="12" width="24" height="18" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M14 12V9a6 6 0 0112 0v3" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3>Transparent & Trustworthy</h3>
+          <p>No hidden agendas. Clear communication, honest pricing guidance, and a fiduciary commitment to your best interests — always.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Client Stories</span>
+        <h2 class="section-title">Real People,<br /><em>Real Results</em></h2>
+      </div>
+
+      <div class="testi-grid">
+        <div class="testi-card reveal-up" style="--delay:0s">
+          <div class="testi-stars">★★★★★</div>
+          <blockquote>
+            "We'd been searching for 8 months with two other agents and nothing. Within 6 weeks of working with Meridian, we were in escrow on our dream home — $40K under asking."
+          </blockquote>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#c9a96e,#e8c97e)">JL</div>
+            <div>
+              <strong>James & Laura Chen</strong>
+              <span>Buyers — Palo Alto</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card testi-card--accent reveal-up" style="--delay:0.15s">
+          <div class="testi-stars">★★★★★</div>
+          <blockquote>
+            "Sold our home in 11 days for $127,000 over list price. The staging advice, the pricing strategy, the marketing — all flawless. This team is in a different league."
+          </blockquote>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#2d4a6a,#4a7a9b)">MR</div>
+            <div>
+              <strong>Michelle Ramirez</strong>
+              <span>Seller — Menlo Park</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal-up" style="--delay:0.3s">
+          <div class="testi-stars">★★★★★</div>
+          <blockquote>
+            "As a first-time buyer I was terrified. They walked me through every step, negotiated hard for me, and made me feel like I was their only client. Truly exceptional."
+          </blockquote>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#c9a96e,#b8935a)">DK</div>
+            <div>
+              <strong>Daniel Kim</strong>
+              <span>First-Time Buyer — Mountain View</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section process-section" id="process">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">How It Works</span>
+        <h2 class="section-title">From Search<br /><em>to Sold</em></h2>
+        <p class="section-sub">A seamless, three-step journey designed to remove the stress and amplify the excitement.</p>
+      </div>
+
+      <div class="process-steps">
+        <div class="process-step reveal-up" style="--delay:0s">
+          <div class="step-num">01</div>
+          <div class="step-icon">
+            <svg viewBox="0 0 48 48" fill="none">
+              <circle cx="22" cy="22" r="13" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M31 31l8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Discover & Define</h3>
+          <p>We start with a deep-dive consultation — your lifestyle, goals, timeline, and non-negotiables — so every showing counts.</p>
+          <div class="step-connector"></div>
+        </div>
+
+        <div class="process-step reveal-up" style="--delay:0.15s">
+          <div class="step-num">02</div>
+          <div class="step-icon">
+            <svg viewBox="0 0 48 48" fill="none">
+              <path d="M12 36V20l12-8 12 8v16" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              <rect x="19" y="26" width="10" height="10" rx="1" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3>Tour & Decide</h3>
+          <p>Curated private showings, honest assessments, and real-time market analysis so you can move with speed and confidence.</p>
+          <div class="step-connector"></div>
+        </div>
+
+        <div class="process-step reveal-up" style="--delay:0.3s">
+          <div class="step-num">03</div>
+          <div class="step-icon">
+            <svg viewBox="0 0 48 48" fill="none">
+              <path d="M16 24l7 7 14-14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3>Negotiate & Close</h3>
+          <p>Aggressive yet strategic offer management, full escrow support, and a celebration when you get the keys to your new life.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="section cta-section">
+    <div class="cta-bg">
+      <div class="cta-gradient"></div>
+      <div class="cta-orb o1"></div>
+      <div class="cta-orb o2"></div>
+    </div>
+    <div class="container">
+      <div class="cta-content reveal-up">
+        <span class="section-tag section-tag--light">Ready When You Are</span>
+        <h2 class="cta-headline">Your Next Chapter<br /><em>Starts with a Call.</em></h2>
+        <p>Join the hundreds of families who trusted Meridian Estates to navigate one of life's biggest decisions — and came out ahead.</p>
+        <a href="#contact" class="btn-primary btn-primary--large">
+          Book Your Free Consultation
+          <svg viewBox="0 0 20 20" fill="none"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+        <p class="cta-footnote">No obligation. No pressure. Just expert guidance.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-left reveal-up">
+          <span class="section-tag">Get in Touch</span>
+          <h2 class="section-title">Let's Start<br /><em>Your Journey</em></h2>
+          <p class="contact-sub">Whether you're buying, selling, or just exploring your options — we're here to give you honest, expert guidance.</p>
+          <div class="contact-info">
+            <div class="contact-item">
+              <svg viewBox="0 0 20 20" fill="none"><path d="M3 5a2 2 0 012-2h10a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2V5z" stroke="currentColor" stroke-width="1.2"/><path d="M3 7l7 5 7-5" stroke="currentColor" stroke-width="1.2"/></svg>
+              <span>hello@meridianestates.com</span>
+            </div>
+            <div class="contact-item">
+              <svg viewBox="0 0 20 20" fill="none"><path d="M2.5 6.5l3-3a1 1 0 011.4 0l2.2 2.2a1 1 0 010 1.4L7.5 8.7c.9 1.8 2 2.9 3.8 3.8l1.6-1.6a1 1 0 011.4 0l2.2 2.2a1 1 0 010 1.4l-3 3C5 19.5.5 15 2.5 6.5z" stroke="currentColor" stroke-width="1.2"/></svg>
+              <span>(650) 555-0192</span>
+            </div>
+            <div class="contact-item">
+              <svg viewBox="0 0 20 20" fill="none"><path d="M10 2C7.24 2 5 4.24 5 7c0 4.25 5 11 5 11s5-6.75 5-11c0-2.76-2.24-5-5-5z" stroke="currentColor" stroke-width="1.2"/><circle cx="10" cy="7" r="2" stroke="currentColor" stroke-width="1.2"/></svg>
+              <span>350 Hamilton Ave, Palo Alto, CA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-right reveal-up" style="--delay:0.15s">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">Full Name</label>
+                <input type="text" id="fname" name="name" placeholder="Sarah Johnson" required />
+                <div class="form-line"></div>
+              </div>
+              <div class="form-group">
+                <label for="femail">Email Address</label>
+                <input type="email" id="femail" name="email" placeholder="sarah@email.com" required />
+                <div class="form-line"></div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="fphone">Phone Number</label>
+              <input type="tel" id="fphone" name="phone" placeholder="(650) 555-0100" />
+              <div class="form-line"></div>
+            </div>
+            <div class="form-group">
+              <label for="ftype">I'm Looking To</label>
+              <select id="ftype" name="type">
+                <option value="">Select an option…</option>
+                <option value="buy">Buy a Home</option>
+                <option value="sell">Sell My Home</option>
+                <option value="invest">Invest in Property</option>
+                <option value="both">Buy & Sell</option>
+              </select>
+              <div class="form-line"></div>
+            </div>
+            <div class="form-group">
+              <label for="fmsg">Your Message</label>
+              <textarea id="fmsg" name="message" rows="4" placeholder="Tell me a little about what you're looking for…"></textarea>
+              <div class="form-line"></div>
+            </div>
+            <button type="submit" class="btn-primary btn-submit" id="submitBtn">
+              <span class="btn-text">Send Message</span>
+              <span class="btn-success" hidden>Message Sent ✓</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <span class="logo-mark">M</span>
+            <span class="logo-text">Meridian Estates</span>
+          </a>
+          <p>Guiding Peninsula families home since 2012.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <strong>Navigate</strong>
+            <a href="#properties">Properties</a>
+            <a href="#about">About</a>
+            <a href="#testimonials">Reviews</a>
+            <a href="#process">Process</a>
+          </div>
+          <div class="footer-col">
+            <strong>Legal</strong>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">DRE #01234567</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Meridian Estates. All rights reserved.</span>
+        <span>Designed with care for every homeowner.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
